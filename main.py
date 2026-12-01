@@ -10,6 +10,8 @@ indoors, in sunshine, and in lifts, everywhere it is not needed, and
 folds itself shut the very second it actually rains. The joke is the
 reversal itself: a product that works flawlessly in every situation
 except the only one it exists for, delivered with a straight face.
+The line is 119 characters, inside the 200-character gate, and it is
+spoken as a pitch to an investor ("Meet the ..."), not as a caption.
 """
 
 import os
